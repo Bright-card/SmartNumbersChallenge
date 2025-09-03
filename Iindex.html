@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تحدي الأرقام الذكي</title>
+  <link rel="icon" href="sounds/nnoonn.png" type="image/png">
+  <link rel="stylesheet" href="st.css">
+</head>
+<body>
+
+  <div class="dice-container">
+    <div class="dice">🎲</div>
+    <div class="dice">🎲</div>
+    <div class="dice">🎲</div>
+    <div class="dice">🎲</div>
+    <div class="dice">🎲</div>
+    <div class="dice">🎲</div>
+    <div class="dice">🎲</div>
+    <div class="dice">🎲</div>
+    <div class="dice">🎲</div>
+    <div class="dice">🎲</div>
+  </div>
+
+  <h1>🎲 تـحـدي الـتـخـمـيـن الـذكـي 🎲</h1>
+  <p>تـم اخـتـيـار رقـم سـري بـيـن { 1 -ُ 100 } هـل تـسـتـطـيـع اكــتـشـافـه ؟؟؟</p>
+
+
+  
+  <div class="form">
+     
+    <input type="number" min="1" max="100" required id="guessField">
+       <label for="guessField">:  اكـتب الـرقم الـذي تـتـوقـعـه</label>
+  </div>
+    <div class="form">
+        <input type="submit" value="إرسـال الـتـخـمـيـن" class="guessSubmit">
+    </div>
+
+  <div class="resultParas">
+    <p class="guesses"></p>
+    <p class="lastResult"></p>
+    <p class="lowOrHi"></p>
+    <p class="attemptsLeft"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
